@@ -1,0 +1,8 @@
+name: cifar100
+root: ${oc.env:MOSAIC_CLIP_DATA_ROOT}
+download: true
+classes: 100
+train_samples: 50000
+test_samples: 10000
+license: see docs/artifacts.md
+

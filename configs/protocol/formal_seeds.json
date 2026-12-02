@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "IMMUTABLE",
+  "formal_evaluation_seeds": [0, 1, 2, 42, 3407],
+  "development_seeds": [0, 1, 2],
+  "supplemental_core_seeds": [0, 1, 2],
+  "forbidden_formal_substitutions": [3, 4],
+  "configuration_must_be_frozen_before_official_test": true,
+  "official_test_used_for_selection": false
+}

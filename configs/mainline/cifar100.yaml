@@ -1,0 +1,133 @@
+experiment_id: MOSAIC_CLIP_RELEASE_MAINLINE
+method: MOSAIC-CLIP
+dataset: cifar100
+dataset_root: ${oc.env:MOSAIC_CLIP_DATA_ROOT}
+num_classes: 100
+gcl_disjoint_ratio: 50
+gcl_blurry_ratio: 50
+gcl_sessions: 10
+session_epochs: 1
+seed: 0
+seeds:
+- 0
+- 1
+- 2
+formal_seeds:
+- 0
+- 1
+- 2
+- 42
+- 3407
+model_name: ViT-B/16
+clip_weight_sha256: 5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f
+prompt_template: a good photo of a {}.
+lora_rank: 16
+lora_mode: vision+only_kv+text
+freeze_text_encoder: false
+num_experts: 20
+text_lr_scale: 0.5
+train_batch_size: 128
+batch_size: 128
+num_workers: 8
+optimizer: adamw
+lr: 0.0007
+weight_decay: 0.0005
+beta1: 0.9
+beta2: 0.999
+optimizer_eps: 1.0e-08
+scheduler: cosine
+warmup_ratio: 0.1
+warmup_steps: -1
+min_lr_ratio: 0.1
+grad_clip_norm: 1.0
+expert_lr: 0.0007
+expert_weight_decay: 0.0005
+expert_warmup_ratio: 0.1
+expert_min_lr_ratio: 0.1
+expert_grad_clip_norm: 1.0
+partition: P5_joint_lambda050
+partition_mixing_weight: 0.25
+xmcd_alpha: 0.25
+maturity_threshold: 5
+expert_capacity: 5
+eta_load: 0.05
+variance_floor: 0.0001
+variance_prior: 0.001
+variance_prior_strength: 2.0
+owner_map_source: ''
+commit_records_source: ''
+maturity_samples: 8
+freeze_mature_classes: 30
+freeze_exposed_ratio: 0.25
+efb:
+  variant: frozen_shared_basis
+  transition: maturity_samples_5_and_20_mature_classes
+  shared_factor: lora_A
+  owner_local_factor: lora_B
+router_memory_backend: cache_fvs
+evidence_mode: fvs
+evidence_dimension: 968
+mapping_mode: hard_class_mapping
+feature:
+  name: MVCE-FVS
+  dimension: 968
+  extraction_batch_size: 128
+  dtype: float32
+  future_columns_zeroed: true
+  fields:
+    frozen_visual_state:
+      start: 0
+      stop: 768
+      dimension: 768
+    visual_spectrum:
+      start: 768
+      stop: 868
+      dimension: 100
+    semantic_spectrum:
+      start: 868
+      stop: 968
+      dimension: 100
+router:
+  name: ClassMarginalRouter
+  input_dimension: 968
+  hidden_width: 512
+  owners: 20
+  classes: 100
+  activation: GELU
+  dropout: 0.1
+  label_smoothing: 0.05
+  owner_head_role: training_only
+  deployment_readout: HARD_EXPOSED_CLASS_TO_OWNER
+  decision_mode: hard_class_mapping
+  lambda_class: 1.0
+  hard_top1_owner: true
+router_training:
+  optimizer: AdamW
+  batch_size: 256
+  learning_rate: 5.5e-05
+  weight_decay: 0.0002
+  max_epochs: 60
+  min_epochs: 5
+  patience: 5
+  scheduler: constant
+  sampling: natural_cumulative
+  selection_split: CUMULATIVE_FIT_ONLY
+  selection_metric: VAL_owner_cross_entropy
+  shuffle_generator_seed_offset: 1907
+evaluation:
+  hpo_split: VAL
+  audit_accessed: false
+  official_test_accessed: false
+  session_end_exposed_class_only: true
+  sessions: 10
+  population_std_ddof: 0
+artifacts:
+  shared_root: artifacts/checkpoints/cifar100/shared
+  unified_protocol: artifacts/protocols/cifar100_runtime_protocol.json
+  fit_val_split: artifacts/splits/cifar100_fit_val_split.pt
+trial_id: MOSAIC_CLIP_CIFAR100_N20_R0p5_A0p25
+stage: RELEASE_FROZEN_VAL
+hpo_seeds:
+- 0
+- 1
+- 2

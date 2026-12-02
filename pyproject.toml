@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mosaic-clip"
+version = "1.0.0"
+description = "Official MOSAIC-CLIP training and supplemental experiment code"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "omegaconf>=2.3.0",
+  "PyYAML>=6.0",
+  "packaging>=24.0",
+  "torch>=2.1",
+  "torchvision>=0.16",
+  "continuum>=1.2",
+  "ftfy>=6.1",
+  "regex>=2023.0",
+  "tqdm>=4.66",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

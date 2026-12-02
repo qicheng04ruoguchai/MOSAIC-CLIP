@@ -1,0 +1,17 @@
+{
+  "artifacts": {
+    "duplicate_audit.json": "eaaefe5e6279ab3b287a5edacd5bc107b36c21722eef1e4293e746914a79cc59",
+    "hpo_fit_list.txt": "9b212b127d6d4238965dbac3d947d90ddf25b0f1a5b9c42a7e92c8d3a3aeedd6",
+    "hpo_val_list.txt": "7ce76eb0928cce2ac1212b11add91fdc447e160848c2cc57f2bcf146c2b94f0f",
+    "protocol.json": "e9a3808a0c58f3a0d6ebd02da068c3edda7f899d8b1b38614318c38fbad68119",
+    "test_identity.tsv": "d2087a4711ba1ed7b72ea9931cd17eef9bf8e138d250c4854717fff70c600ea6",
+    "train_identity.tsv": "62c68d80a0d91b3b9ec6b32b7182e34207395f56efc1fa0da2543ddec0157c32"
+  },
+  "protocol_id": "IMAGENET_R_GCL_LIST_V1",
+  "protocol_identity_sha256": "8f53b17894c3e4720315cbb0030654be9d44c4df6affc2231f6db9c7a59fe9de",
+  "source": {
+    "imagenet_R_classes.txt": "5e280b6eb4246282f3a10554b7c781a176e5962c5b48b24931796e8f55bd2fd2",
+    "train_list.txt": "5f0d897f03c01d50a1a0e3a1a598f437edb0648b370b920a5eb58c5c415cff50",
+    "val_list.txt": "c9b609d3925e2ff4a3419d161e12d2288b7f0d68ee9d5f4eac605677f05c54a0"
+  }
+}

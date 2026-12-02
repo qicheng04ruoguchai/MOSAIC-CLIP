@@ -1,0 +1,20 @@
+dataset: imagenet-r
+dataset_root: ${oc.env:MOSAIC_CLIP_IMAGENETR_ROOT}
+num_classes: 200
+
+# clip_baseline/clip_gcl protocol: consume these fixed files directly.
+imagenetr_split_source: list
+imagenetr_train_manifest: train_list.txt
+imagenetr_test_manifest: val_list.txt
+imagenetr_development_role: official_train
+imagenetr_benchmark_access_role: blocked_until_frozen_formal_evaluation
+imagenetr_protocol_manifest: artifacts/protocols/imagenet_r/protocol.json
+imagenetr_protocol_id: IMAGENET_R_GCL_LIST_V1
+imagenetr_protocol_identity_sha256: 8f53b17894c3e4720315cbb0030654be9d44c4df6affc2231f6db9c7a59fe9de
+imagenetr_train_manifest_sha256: 5f0d897f03c01d50a1a0e3a1a598f437edb0648b370b920a5eb58c5c415cff50
+imagenetr_test_manifest_sha256: c9b609d3925e2ff4a3419d161e12d2288b7f0d68ee9d5f4eac605677f05c54a0
+
+formal_split: OFFICIAL_TEST
+formal_seeds: [0, 1, 2, 42, 3407]
+configuration_must_be_frozen_before_test: true
+official_test_used_for_selection: false

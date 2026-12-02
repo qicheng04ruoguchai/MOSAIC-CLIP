@@ -1,0 +1,32 @@
+{
+  "clip_vit_b16_weight_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "cuda": "13.0",
+  "cudnn": 92000,
+  "format": "mosaic_clip_formal_environment_v1",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "openai_clip": {
+    "commit": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+    "repository": "https://github.com/openai/CLIP.git",
+    "source_sha256": {
+      "__init__.py": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8",
+      "clip.py": "9540f200fbf8145479fa655382a56dab048d238cc698b9cbd8df3b6d86d3f1b6",
+      "model.py": "9902cbe5ee90a1da2aa3e6f043e8a23dc1f8831193b963785c9af03d5c7bef2c",
+      "simple_tokenizer.py": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad"
+    }
+  },
+  "packages": {
+    "Pillow": "12.3.0",
+    "PyYAML": "6.0.3",
+    "clip": "1.0",
+    "continuum": "1.2.7",
+    "ftfy": "6.3.1",
+    "numpy": "2.4.6",
+    "omegaconf": "2.3.1",
+    "regex": "2026.7.19",
+    "torch": "2.13.0+cu130",
+    "torchvision": "0.28.0",
+    "tqdm": "4.69.0"
+  },
+  "platform_note": "authoritative formal-run environment snapshot",
+  "python": "3.12.3"
+}

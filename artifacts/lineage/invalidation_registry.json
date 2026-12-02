@@ -1,0 +1,6 @@
+{
+  "format": "mosaic_clip_release_invalidation_registry_v1",
+  "invalid_artifacts": [],
+  "official_test_accessed": false,
+  "note": "Invalid historical artifact roots were intentionally excluded from this release."
+}

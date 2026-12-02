@@ -1,0 +1,957 @@
+{
+  "benchmark_test_internal_groups": 3,
+  "cross_split_groups": 18,
+  "cross_synset_groups": 48,
+  "duplicate_content_groups_total": 59,
+  "groups": [
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n01806143/graphic_9.jpg",
+          "split": "train",
+          "synset": "n01806143"
+        },
+        {
+          "relative_path": "imagenet-r/n01860187/graphic_3.jpg",
+          "split": "eval",
+          "synset": "n01860187"
+        }
+      ],
+      "sha256": "02fe5297e4765070d458fe8ca6520d74e42c8e315ad6f7b4256f45677b7208ab"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02110185/painting_26.jpg",
+          "split": "train",
+          "synset": "n02110185"
+        },
+        {
+          "relative_path": "imagenet-r/n02114367/misc_36.jpg",
+          "split": "train",
+          "synset": "n02114367"
+        }
+      ],
+      "sha256": "03685efeaa8e62a8641894f0888a56894eb2a40ee99b70751a736d45fe0471fd"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n04133789/videogame_3.jpg",
+          "split": "train",
+          "synset": "n04133789"
+        },
+        {
+          "relative_path": "imagenet-r/n04118538/videogame_12.jpg",
+          "split": "eval",
+          "synset": "n04118538"
+        }
+      ],
+      "sha256": "03e1fe9cf458be94cfb4520be41c01c3d3d70cde38511b9d4ae543eb3d545987"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n01518878/cartoon_0.jpg",
+          "split": "train",
+          "synset": "n01518878"
+        },
+        {
+          "relative_path": "imagenet-r/n03124170/cartoon_1.jpg",
+          "split": "train",
+          "synset": "n03124170"
+        }
+      ],
+      "sha256": "0754ebacbf42439580a27e747b7bd35e66f9dc5ea7c11f3d88a0d3059aa6e284"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02088238/misc_30.jpg",
+          "split": "train",
+          "synset": "n02088238"
+        },
+        {
+          "relative_path": "imagenet-r/n02088364/misc_13.jpg",
+          "split": "train",
+          "synset": "n02088364"
+        }
+      ],
+      "sha256": "0f99820fe0cf33887f96b588a8bf79924bd471be462b47ffd99bf0d4eadaaa18"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n09472597/videogame_20.jpg",
+          "split": "train",
+          "synset": "n09472597"
+        },
+        {
+          "relative_path": "imagenet-r/n09472597/videogame_32.jpg",
+          "split": "train",
+          "synset": "n09472597"
+        }
+      ],
+      "sha256": "165c19499051ab5d81d19a7928db6ca4e13c222b116b3e2e6db88f9c5dcaea33"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_6.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        },
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_8.jpg",
+          "split": "eval",
+          "synset": "n03773504"
+        }
+      ],
+      "sha256": "22a42d4f4e8f5b8c1d820a4841cb7fa19e72817174a257f47743e48810c5948a"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_0.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        },
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_1.jpg",
+          "split": "eval",
+          "synset": "n03773504"
+        }
+      ],
+      "sha256": "237ec1019ceb80a1798dc76193132382c8a77d41c87f0d6bf80145d586e033a3"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02909870/videogame_3.jpg",
+          "split": "train",
+          "synset": "n02909870"
+        },
+        {
+          "relative_path": "imagenet-r/n02909870/videogame_7.jpg",
+          "split": "train",
+          "synset": "n02909870"
+        }
+      ],
+      "sha256": "2473307cc8f374d716c858a67da889fb9bc140aa49cc0eb9649e1ddb3649192a"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n04133789/videogame_1.jpg",
+          "split": "train",
+          "synset": "n04133789"
+        },
+        {
+          "relative_path": "imagenet-r/n04118538/videogame_8.jpg",
+          "split": "eval",
+          "synset": "n04118538"
+        }
+      ],
+      "sha256": "2b6c78e60e2dd59f323823fa98ed8d6d24aab2e6b8428bfe1df8326f5252a365"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n07753592/misc_1.jpg",
+          "split": "train",
+          "synset": "n07753592"
+        },
+        {
+          "relative_path": "imagenet-r/n07753592/misc_120.jpg",
+          "split": "train",
+          "synset": "n07753592"
+        }
+      ],
+      "sha256": "2bc576eb0e8a9775ef37a1cccf00058f54dd6ea54671e129c8081f406f9921bc"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/videogame_7.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n02951358/videogame_4.jpg",
+          "split": "train",
+          "synset": "n02951358"
+        }
+      ],
+      "sha256": "2e01004107999c4dfab9ad57d39aab2ea4b72f66dec8e7bae6ae0a8e69c01354"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02110185/painting_5.jpg",
+          "split": "train",
+          "synset": "n02110185"
+        },
+        {
+          "relative_path": "imagenet-r/n02114367/misc_2.jpg",
+          "split": "train",
+          "synset": "n02114367"
+        }
+      ],
+      "sha256": "33964e2ba2cd5b4aec63bbea304603abcae75f0294134b89e911ee07079749fb"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02113624/sketch_22.jpg",
+          "split": "train",
+          "synset": "n02113624"
+        },
+        {
+          "relative_path": "imagenet-r/n02113799/sketch_11.jpg",
+          "split": "train",
+          "synset": "n02113799"
+        }
+      ],
+      "sha256": "3a0c802a05d7f5173975c1fe492bb150eab82ba61c898c48c1cfe9f219ec5cda"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/videogame_0.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n02951358/videogame_0.jpg",
+          "split": "train",
+          "synset": "n02951358"
+        }
+      ],
+      "sha256": "421177dea3742b09471dda087ecbbecbd3692a63856b9169c0a9618490011f08"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n07753592/misc_185.jpg",
+          "split": "train",
+          "synset": "n07753592"
+        },
+        {
+          "relative_path": "imagenet-r/n07753592/misc_70.jpg",
+          "split": "train",
+          "synset": "n07753592"
+        }
+      ],
+      "sha256": "44678b16d5b886f3a6a75345677d7296e453832afc4ae04ad5b5a5018f066a36"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_2.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_1.jpg",
+          "split": "eval",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "47b76181b19324f9fd38c2bedca622e9ed9c8d4a79a91ef1e2192061cac91be4"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_16.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_12.jpg",
+          "split": "eval",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "4839327c8a7f170a8d48875e10490b701e52f7957dc0f7279bb02d8e04106f63"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_7.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_5.jpg",
+          "split": "eval",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "492bc309817b929abf906621e30d30b05b88e9faec08451c1251c7ddd933ff7f"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_13.jpg",
+          "split": "eval",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_9.jpg",
+          "split": "eval",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "492ebe9561d6f277d537a7bc5140456b0dc53dcfe8d71fa8d380eca1f5903ad0"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_17.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_13.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "49babf909c4e39fd618b3c09d4cdbf4017d2e1e3eb8879c4cd66ea6f39d6b7df"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02317335/videogame_0.jpg",
+          "split": "train",
+          "synset": "n02317335"
+        },
+        {
+          "relative_path": "imagenet-r/n02346627/videogame_0.jpg",
+          "split": "train",
+          "synset": "n02346627"
+        }
+      ],
+      "sha256": "49c77bd07a1ef7c252f563298d4f0551619114346380c0a7043ceef25b1ef34e"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/graphic_0.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n04389033/graphic_1.jpg",
+          "split": "train",
+          "synset": "n04389033"
+        }
+      ],
+      "sha256": "4ea2727c7715e7baa70db2754c59d564036d20d2156c1bc9cca77f12899a487c"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03372029/embroidery_1.jpg",
+          "split": "train",
+          "synset": "n03372029"
+        },
+        {
+          "relative_path": "imagenet-r/n07718472/embroidery_1.jpg",
+          "split": "train",
+          "synset": "n07718472"
+        }
+      ],
+      "sha256": "50fd0fe3f8c31c60bf5cf577cf08a5cfc99a75e342d464e2edf227f9edb3b53b"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02951358/videogame_3.jpg",
+          "split": "train",
+          "synset": "n02951358"
+        },
+        {
+          "relative_path": "imagenet-r/n02950826/videogame_4.jpg",
+          "split": "eval",
+          "synset": "n02950826"
+        }
+      ],
+      "sha256": "57b147e4bfee07846cf5d2f982d361ac97f96bfb3cd545b69abca9a2412abab3"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02395406/cartoon_32.jpg",
+          "split": "train",
+          "synset": "n02395406"
+        },
+        {
+          "relative_path": "imagenet-r/n07745940/cartoon_18.jpg",
+          "split": "train",
+          "synset": "n07745940"
+        }
+      ],
+      "sha256": "587c395627bbf0b3a40e931b931b293ff17a27162be6f1fd02df5ee0d62ad545"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_7.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        },
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_9.jpg",
+          "split": "eval",
+          "synset": "n03773504"
+        }
+      ],
+      "sha256": "5aeeccff873e3459991a47eec68194aa21b5c4d971361abf8c103c88a7202758"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02948072/graphic_0.jpg",
+          "split": "train",
+          "synset": "n02948072"
+        },
+        {
+          "relative_path": "imagenet-r/n07745940/graphic_0.jpg",
+          "split": "eval",
+          "synset": "n07745940"
+        }
+      ],
+      "sha256": "5c104dce25df24aa1021928feccf8b412a0b70ba5f3fc968d61467c8faa4b72e"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/videogame_11.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n02951358/videogame_6.jpg",
+          "split": "eval",
+          "synset": "n02951358"
+        }
+      ],
+      "sha256": "65cdbf9b1c2d661b1d55c7edab7773304f33a90e133b1160124c54a6c2c6996d"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02883205/cartoon_17.jpg",
+          "split": "train",
+          "synset": "n02883205"
+        },
+        {
+          "relative_path": "imagenet-r/n07614500/cartoon_14.jpg",
+          "split": "train",
+          "synset": "n07614500"
+        }
+      ],
+      "sha256": "6645c2649ad102911118fcf73c67979e318a2201f7d54d564a76cd1129a327a1"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_18.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_14.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "6922db5dfe1d60fbb6c0e8f878ab60b1927e151fc3750f438d79a4c11094b8e1"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n04118538/videogame_9.jpg",
+          "split": "train",
+          "synset": "n04118538"
+        },
+        {
+          "relative_path": "imagenet-r/n04133789/videogame_2.jpg",
+          "split": "eval",
+          "synset": "n04133789"
+        }
+      ],
+      "sha256": "6b07a63fdc550282fe4d747bcce153d83a6bc5ca99cf7ba525c86fd220914dba"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02128385/toy_11.jpg",
+          "split": "train",
+          "synset": "n02128385"
+        },
+        {
+          "relative_path": "imagenet-r/n02130308/toy_10.jpg",
+          "split": "train",
+          "synset": "n02130308"
+        }
+      ],
+      "sha256": "6c5c97e86b88bd2c12f8652bf941b2a29a7f6db3a5918d7b0a166efa0d17f31c"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/videogame_3.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n02951358/videogame_2.jpg",
+          "split": "train",
+          "synset": "n02951358"
+        }
+      ],
+      "sha256": "779220fc279e523fd908256c6fb73637570422088194b350506d87a447eb6b5f"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n09835506/videogame_12.jpg",
+          "split": "train",
+          "synset": "n09835506"
+        },
+        {
+          "relative_path": "imagenet-r/n09835506/videogame_2.jpg",
+          "split": "train",
+          "synset": "n09835506"
+        }
+      ],
+      "sha256": "79da9f03123f9bec30304610e623c7ba5b66e02e5be47f7f66b2b1629379e4f4"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/videogame_1.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n02951358/videogame_1.jpg",
+          "split": "eval",
+          "synset": "n02951358"
+        }
+      ],
+      "sha256": "8d03626caa461872a784dae4d89e88041cecc29b61ea4ffe7c734c5719c6db2a"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_4.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_3.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "97e3455984edb489a2faefc5ff661b222a438504430707c89397f2f9999d019a"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_20.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_15.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "a3ce31a3137e6c490b0651d55986c60dcef61a8e6d773ad51c522f3e989766e4"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n07753592/misc_116.jpg",
+          "split": "train",
+          "synset": "n07753592"
+        },
+        {
+          "relative_path": "imagenet-r/n07753592/misc_13.jpg",
+          "split": "train",
+          "synset": "n07753592"
+        }
+      ],
+      "sha256": "ae02bb662739cf5076f619ce78f51fac8a1a0a124ea2e609e6deb2515d15900b"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/videogame_9.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n02951358/videogame_5.jpg",
+          "split": "train",
+          "synset": "n02951358"
+        }
+      ],
+      "sha256": "b06b9feefd7db55e1cccd687b5c1b3cdcfacce3d78bf7da5ff807087f524cef9"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02906734/cartoon_48.jpg",
+          "split": "train",
+          "synset": "n02906734"
+        },
+        {
+          "relative_path": "imagenet-r/n02939185/cartoon_11.jpg",
+          "split": "train",
+          "synset": "n02939185"
+        }
+      ],
+      "sha256": "b0c7fe2907c5b208f4497187482d8d13075eafc071bcfbfd59bd0f26f3574cb0"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_6.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_4.jpg",
+          "split": "eval",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "b456c6ae15a275e4eb4c8e8a44875300b73e40df229b0033e759f36687a3df70"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_15.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_11.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "bb193879ee87697ee718992c6117e398c259d1e709dcfb0b7eba3ba6d1649bab"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/art_0.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n04389033/art_2.jpg",
+          "split": "train",
+          "synset": "n04389033"
+        }
+      ],
+      "sha256": "bd4dde8dea970e76df3fce9ec0f498b4a4a5585a7c6ecdd53d80866aabf19a7c"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02814860/videogame_0.jpg",
+          "split": "train",
+          "synset": "n02814860"
+        },
+        {
+          "relative_path": "imagenet-r/n02814860/videogame_16.jpg",
+          "split": "eval",
+          "synset": "n02814860"
+        }
+      ],
+      "sha256": "bdc10c823561eedbf7bdceccd52e566b5b6463729a302c8593acc98a6312e209"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n04409515/videogame_10.jpg",
+          "split": "train",
+          "synset": "n04409515"
+        },
+        {
+          "relative_path": "imagenet-r/n04409515/videogame_15.jpg",
+          "split": "train",
+          "synset": "n04409515"
+        }
+      ],
+      "sha256": "c15a66290c548aa79230597ed075a0934c199795f685c76328c39e3c4ead4cc6"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03947888/videogame_12.jpg",
+          "split": "train",
+          "synset": "n03947888"
+        },
+        {
+          "relative_path": "imagenet-r/n03947888/videogame_9.jpg",
+          "split": "train",
+          "synset": "n03947888"
+        }
+      ],
+      "sha256": "c4e9336ef67503663596ba551d803fa3099f1e26ba0ada0b9501395c027c4474"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/videogame_12.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n02951358/videogame_7.jpg",
+          "split": "train",
+          "synset": "n02951358"
+        }
+      ],
+      "sha256": "cb05f11d167624db884078731d305aa72f19f06d0e1f97f4eec9a956d3a11095"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n01944390/misc_43.jpg",
+          "split": "train",
+          "synset": "n01944390"
+        },
+        {
+          "relative_path": "imagenet-r/n07734744/cartoon_13.jpg",
+          "split": "train",
+          "synset": "n07734744"
+        }
+      ],
+      "sha256": "cd2d573ecaf8230f978653c5341f45917aed2160b49d763c0d5378898a809824"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02099601/sketch_5.jpg",
+          "split": "train",
+          "synset": "n02099601"
+        },
+        {
+          "relative_path": "imagenet-r/n02099712/sketch_0.jpg",
+          "split": "train",
+          "synset": "n02099712"
+        }
+      ],
+      "sha256": "ce20765dc495bb5e9445d8dcd289c4631d89e0a0243fbde8bba0f68029072579"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n07753592/misc_101.jpg",
+          "split": "eval",
+          "synset": "n07753592"
+        },
+        {
+          "relative_path": "imagenet-r/n07753592/misc_181.jpg",
+          "split": "eval",
+          "synset": "n07753592"
+        }
+      ],
+      "sha256": "d6420c69f857185a9cc7f7493f9ae00db5672fb8f7c43cb143273529785e2bf2"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02128385/sculpture_4.jpg",
+          "split": "train",
+          "synset": "n02128385"
+        },
+        {
+          "relative_path": "imagenet-r/n02128757/sculpture_3.jpg",
+          "split": "train",
+          "synset": "n02128757"
+        }
+      ],
+      "sha256": "e2cd4a9d114d86b2cdab08c1fc1ae7bdc85b1b067566201317042bbd85032eaa"
+    },
+    {
+      "cross_synset": false,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02007558/deviantart_4.jpg",
+          "split": "train",
+          "synset": "n02007558"
+        },
+        {
+          "relative_path": "imagenet-r/n02007558/deviantart_8.jpg",
+          "split": "train",
+          "synset": "n02007558"
+        }
+      ],
+      "sha256": "e3b9aa3a3d53c4d60afc807355e4be88ea9ccfc287af1c01759601d3ef9147f8"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_11.jpg",
+          "split": "train",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_8.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "ec50e9507589a23285d18a336f0fac91ccbbb9712582ce535a602910ddd13e8a"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n02950826/videogame_15.jpg",
+          "split": "train",
+          "synset": "n02950826"
+        },
+        {
+          "relative_path": "imagenet-r/n02951358/videogame_8.jpg",
+          "split": "train",
+          "synset": "n02951358"
+        }
+      ],
+      "sha256": "f43198026f63f81e8c996eb0113c98cba21d8b636f871fd1ac59ac70f9ff9312"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_10.jpg",
+          "split": "train",
+          "synset": "n03888257"
+        },
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_14.jpg",
+          "split": "eval",
+          "synset": "n03773504"
+        }
+      ],
+      "sha256": "f8bdf30416e1492dd6fd328e115ee51d01f459d69dd19d4a15bec43836ab88db"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n03773504/videogame_3.jpg",
+          "split": "eval",
+          "synset": "n03773504"
+        },
+        {
+          "relative_path": "imagenet-r/n03888257/videogame_2.jpg",
+          "split": "eval",
+          "synset": "n03888257"
+        }
+      ],
+      "sha256": "fa7b16a96784897aa0cfad238d3fccc3706f9f82fdfefbd26358f4a2ebc28232"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n04118538/videogame_3.jpg",
+          "split": "train",
+          "synset": "n04118538"
+        },
+        {
+          "relative_path": "imagenet-r/n04133789/videogame_0.jpg",
+          "split": "train",
+          "synset": "n04133789"
+        }
+      ],
+      "sha256": "fb0c23d0c655a5f14758921714327b6dab26240e4d7792019b6c5be8309df70a"
+    },
+    {
+      "cross_synset": true,
+      "samples": [
+        {
+          "relative_path": "imagenet-r/n04325704/origami_0.jpg",
+          "split": "train",
+          "synset": "n04325704"
+        },
+        {
+          "relative_path": "imagenet-r/n03775071/origami_0.jpg",
+          "split": "eval",
+          "synset": "n03775071"
+        }
+      ],
+      "sha256": "ffa95a9a7224e805032cd03d02678493baf10ddff1cf173b9108042943504267"
+    }
+  ],
+  "policy": "preserve original manifests; sensitivity evaluation may exclude duplicates",
+  "protocol_id": "IMAGENET_R_GCL_LIST_V1",
+  "protocol_identity_sha256": "8f53b17894c3e4720315cbb0030654be9d44c4df6affc2231f6db9c7a59fe9de",
+  "train_internal_groups": 38,
+  "warning": "WARN_CROSS_SPLIT_CONTENT_DUPLICATES_18"
+}

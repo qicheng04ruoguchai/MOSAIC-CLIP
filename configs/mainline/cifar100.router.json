@@ -1,0 +1,32 @@
+{
+  "architecture": "vanilla",
+  "batch_size": 256,
+  "candidate_id": "MOSAIC_CLIP_FINAL_CIFAR100",
+  "checkpoint_selection": "VAL_owner_cross_entropy",
+  "class_loss_weight": 4.0,
+  "decision_mode": "hard_class_mapping",
+  "dropout": 0.1,
+  "evidence_mode": "fvs",
+  "final_global_hpo_eligible": false,
+  "hidden_dimension": 512,
+  "label_smoothing": 0.05,
+  "learning_rate": 5.5e-05,
+  "max_epochs": 60,
+  "min_epochs": 5,
+  "official_test_accessed": false,
+  "optimizer": "AdamW",
+  "patience": 5,
+  "resolved_config_hash": "16d7a93563991b94318862f640c90e04f2c1d2c3b794c0dbf802604aa9ecb7dd",
+  "round": "c2_router",
+  "router_memory_backend": "cache_fvs",
+  "sampling": "natural_cumulative",
+  "scheduler": "constant",
+  "tuning_axis_identity": {
+    "class_loss_weight": 4.0,
+    "num_experts": 20,
+    "text_lr_scale": 0.5,
+    "xmcd_alpha": 0.25
+  },
+  "warmstart_role": "STAGE2_LOCKED_COARSE_HPO",
+  "weight_decay": 0.0002
+}

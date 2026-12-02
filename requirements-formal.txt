@@ -1,0 +1,13 @@
+# Direct packages from the authoritative Python 3.12.3 formal environment.
+numpy==2.4.6
+omegaconf==2.3.1
+PyYAML==6.0.3
+packaging==26.2
+torch==2.13.0
+torchvision==0.28.0
+continuum==1.2.7
+ftfy==6.3.1
+regex==2026.7.19
+tqdm==4.69.0
+Pillow==12.3.0
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6

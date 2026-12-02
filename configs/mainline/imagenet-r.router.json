@@ -1,0 +1,32 @@
+{
+  "architecture": "vanilla",
+  "batch_size": 512,
+  "candidate_id": "MOSAIC_CLIP_FINAL_IMAGENET_R",
+  "checkpoint_selection": "VAL_owner_cross_entropy",
+  "class_loss_weight": 4.0,
+  "decision_mode": "hard_class_mapping",
+  "dropout": 0.2,
+  "evidence_mode": "fvs",
+  "final_global_hpo_eligible": false,
+  "hidden_dimension": 512,
+  "label_smoothing": 0.0,
+  "learning_rate": 0.00024,
+  "max_epochs": 67,
+  "min_epochs": 10,
+  "official_test_accessed": false,
+  "optimizer": "AdamW",
+  "patience": 8,
+  "resolved_config_hash": "2f8469fd70b32c4eefe643be8452410e64e4674ae031623a75718df7388b202a",
+  "round": "c2_router",
+  "router_memory_backend": "cache_fvs",
+  "sampling": "natural_cumulative",
+  "scheduler": "constant",
+  "tuning_axis_identity": {
+    "class_loss_weight": 4.0,
+    "num_experts": 20,
+    "text_lr_scale": 1.5,
+    "xmcd_alpha": 0.25
+  },
+  "warmstart_role": "STAGE2_LOCKED_COARSE_HPO",
+  "weight_decay": 0.0005
+}

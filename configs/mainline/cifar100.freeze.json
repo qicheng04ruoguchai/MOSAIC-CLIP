@@ -1,0 +1,71 @@
+{
+  "architecture": "vanilla",
+  "candidate": {
+    "architecture": "vanilla",
+    "batch_size": 256,
+    "candidate_id": "MOSAIC_CLIP_FINAL_CIFAR100",
+    "checkpoint_selection": "VAL_owner_cross_entropy",
+    "class_loss_weight": 4.0,
+    "decision_mode": "hard_class_mapping",
+    "dropout": 0.1,
+    "evidence_mode": "fvs",
+    "final_global_hpo_eligible": false,
+    "hidden_dimension": 512,
+    "label_smoothing": 0.05,
+    "learning_rate": 5.5e-05,
+    "max_epochs": 60,
+    "min_epochs": 5,
+    "official_test_accessed": false,
+    "optimizer": "AdamW",
+    "patience": 5,
+    "resolved_config_hash": "16d7a93563991b94318862f640c90e04f2c1d2c3b794c0dbf802604aa9ecb7dd",
+    "round": "c2_router",
+    "router_memory_backend": "cache_fvs",
+    "sampling": "natural_cumulative",
+    "scheduler": "constant",
+    "tuning_axis_identity": {
+      "class_loss_weight": 4.0,
+      "num_experts": 20,
+      "text_lr_scale": 0.5,
+      "xmcd_alpha": 0.25
+    },
+    "warmstart_role": "STAGE2_LOCKED_COARSE_HPO",
+    "weight_decay": 0.0002
+  },
+  "configuration_frozen_before_test": true,
+  "dataset": "cifar100",
+  "display_name": "MOSAIC-CLIP final",
+  "formal_seeds": [
+    0,
+    1,
+    2,
+    42,
+    3407
+  ],
+  "formal_split": "OFFICIAL_TEST",
+  "format": "mosaic_clip_release_candidate_freeze_v1",
+  "frozen_at": "2026-07-25T00:00:00Z",
+  "hpo_seeds": [
+    0,
+    1,
+    2
+  ],
+  "identity": "35d590321255a914fd4ce5b1c611b1012c485657057cd68855b76c4b4a389a42",
+  "official_test_accessed": false,
+  "router_config": "configs/mainline/cifar100.router.json",
+  "router_config_sha256": "859b13a52a39b655ea3a2a24ed1726391ed064b99dcc28e067539e8e2de98711",
+  "selected_axes": {
+    "class_owner_loss_weight": 4,
+    "evidence": "fvs",
+    "mapping": "hard_class_mapping",
+    "num_experts": 20,
+    "text_lr_scale": 0.5,
+    "xmcd_alpha": 0.25
+  },
+  "selection_split": "VAL",
+  "source_freeze_sha256": "56acebe7a1fdded76586e743cd1b7be869d28eb26896e432a2d726067cc0ad6e",
+  "status": "CONFIG_FROZEN_BEFORE_TEST",
+  "test_used_for_selection": false,
+  "upstream_config": "configs/mainline/cifar100.yaml",
+  "upstream_config_sha256": "331402dee4021ac34d2576d0dc28b223d389b8153cd5c536f472a981c4242da0"
+}

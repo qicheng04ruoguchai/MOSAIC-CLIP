@@ -1,0 +1,51 @@
+registry_version: 1
+mainline:
+  architecture: vanilla_cache_fvs_hard_class_mapping
+  formal_seeds: [0, 1, 2, 42, 3407]
+  datasets:
+    cifar100:
+      config: configs/mainline/cifar100.yaml
+      router: configs/mainline/cifar100.router.json
+      freeze: configs/mainline/cifar100.freeze.json
+    imagenet-r:
+      config: configs/mainline/imagenet-r.yaml
+      router: configs/mainline/imagenet-r.router.json
+      freeze: configs/mainline/imagenet-r.freeze.json
+ablation:
+  seeds: [0, 1, 2]
+  upstream:
+    without_efb: {expert_variant: E1}
+    unfrozen_efb: {expert_variant: E2}
+    equal_lr_paired: {text_lr_scale: 1.0}
+    vision_only: {expert_variant: E4}
+    text_only: {expert_variant: E5}
+  partition:
+    sim: {strategy: crossmodal_similarity_only, implementation: P2_crossmodal_route_only}
+    rd: {strategy: random_balanced, implementation: P0_external_balanced}
+    sess_full: {strategy: session_expert, implementation: P0_external_balanced, num_experts: 10}
+    full: {strategy: xm_cd, implementation: P5_joint_lambda050, xmcd_alpha: 0.25}
+  router:
+    evidence_f: {variant: F1, datasets: [imagenet-r]}
+    evidence_v_plus_s: {variant: F4}
+    linear_router: {variant: R1}
+    direct_owner: {variant: R2, decision_mode: marginalization}
+    mapping_marginalization: {variant: F0, decision_mode: marginalization}
+    owner_only: {variant: T1}
+    class_only: {variant: T2}
+sensitivity:
+  seeds: [0, 1, 2]
+  grids:
+    cifar100:
+      num_experts: [5, 10, 20, 25, 50]
+      text_lr_scale: [0.0, 0.1, 0.25, 0.5, 0.8, 1.0]
+      xmcd_alpha: [0.0, 0.2, 0.25, 0.5, 0.8, 1.0]
+      class_loss_weight: [0.0, 2.0, 4.0, 8.0, 16.0]
+    imagenet-r:
+      num_experts: [5, 10, 20, 25, 50]
+      text_lr_scale: [0.0, 0.1, 0.25, 0.5, 0.8, 1.0, 1.5]
+      xmcd_alpha: [0.0, 0.2, 0.25, 0.5, 0.8, 1.0]
+      class_loss_weight: [0.0, 2.0, 4.0, 8.0, 16.0]
+protocol:
+  selection_split: VAL
+  official_test_used_for_selection: false
+  population_std_ddof: 0

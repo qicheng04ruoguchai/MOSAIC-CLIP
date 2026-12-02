@@ -1,0 +1,139 @@
+experiment_id: MOSAIC_CLIP_RELEASE_MAINLINE
+method: MOSAIC-CLIP
+dataset: imagenet-r
+dataset_root: ${oc.env:MOSAIC_CLIP_IMAGENETR_ROOT}
+num_classes: 200
+data_source_manifest: artifacts/protocols/imagenet_r/protocol.json
+imagenetr_split_source: list
+imagenetr_protocol_manifest: artifacts/protocols/imagenet_r/protocol.json
+imagenetr_development_role: official_train
+imagenetr_benchmark_access_role: blocked_until_frozen_formal_evaluation
+gcl_disjoint_ratio: 50
+gcl_blurry_ratio: 50
+gcl_preserve_blurry_remainder: true
+gcl_sessions: 10
+session_epochs: 1
+seed: 0
+seeds:
+- 0
+- 1
+- 2
+formal_seeds:
+- 0
+- 1
+- 2
+- 42
+- 3407
+model_name: ViT-B/16
+clip_weight_sha256: 5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f
+prompt_template: a good photo of a {}.
+lora_rank: 8
+lora_mode: vision+only_kv+text
+freeze_text_encoder: false
+num_experts: 20
+text_lr_scale: 1.5
+train_batch_size: 128
+batch_size: 128
+num_workers: 8
+optimizer: adamw
+lr: 0.0007674390181198299
+weight_decay: 0.001
+beta1: 0.9
+beta2: 0.999
+optimizer_eps: 1.0e-08
+scheduler: cosine
+warmup_ratio: 0.03
+warmup_steps: -1
+min_lr_ratio: 0.2
+grad_clip_norm: 1.0
+expert_lr: 0.0012694644415914421
+expert_weight_decay: 0.002
+expert_warmup_ratio: 0.03
+expert_min_lr_ratio: 0.2
+expert_grad_clip_norm: 1.0
+partition: P5_joint_lambda050
+partition_mixing_weight: 0.25
+xmcd_alpha: 0.25
+maturity_threshold: 5
+expert_capacity: 10
+eta_load: 0.1
+variance_floor: 0.0001
+variance_prior: 0.001
+variance_prior_strength: 2.0
+owner_map_source: ''
+commit_records_source: ''
+maturity_samples: 8
+freeze_mature_classes: 60
+freeze_exposed_ratio: 0.25
+efb:
+  variant: frozen_shared_basis
+  transition: maturity_samples_5_and_40_mature_classes
+  shared_factor: lora_A
+  owner_local_factor: lora_B
+router_memory_backend: cache_fvs
+evidence_mode: fvs
+evidence_dimension: 1168
+mapping_mode: hard_class_mapping
+feature:
+  name: MVCE-FVS
+  dimension: 1168
+  extraction_batch_size: 128
+  dtype: float32
+  future_columns_zeroed: true
+  fields:
+    frozen_visual_state:
+      start: 0
+      stop: 768
+      dimension: 768
+    visual_spectrum:
+      start: 768
+      stop: 968
+      dimension: 200
+    semantic_spectrum:
+      start: 968
+      stop: 1168
+      dimension: 200
+router:
+  name: ClassMarginalRouter
+  input_dimension: 1168
+  hidden_width: 512
+  owners: 20
+  classes: 200
+  activation: GELU
+  dropout: 0.2
+  label_smoothing: 0.0
+  owner_head_role: training_only
+  deployment_readout: HARD_EXPOSED_CLASS_TO_OWNER
+  decision_mode: hard_class_mapping
+  lambda_class: 1.0
+  hard_top1_owner: true
+router_training:
+  optimizer: AdamW
+  batch_size: 512
+  learning_rate: 0.00024
+  weight_decay: 0.0005
+  max_epochs: 67
+  min_epochs: 10
+  patience: 8
+  scheduler: constant
+  sampling: natural_cumulative
+  selection_split: CUMULATIVE_FIT_ONLY
+  selection_metric: VAL_owner_cross_entropy
+  shuffle_generator_seed_offset: 1907
+evaluation:
+  hpo_split: VAL
+  audit_accessed: false
+  official_test_accessed: false
+  session_end_exposed_class_only: true
+  sessions: 10
+  population_std_ddof: 0
+artifacts:
+  shared_root: artifacts/checkpoints/imagenetr/shared
+  unified_protocol: artifacts/protocols/imagenetr_runtime_protocol.json
+  fit_val_split: artifacts/splits/imagenetr_fit_val_split.pt
+trial_id: MOSAIC_CLIP_IMAGENETR_N20_R1p5_A0p25
+stage: RELEASE_FROZEN_VAL
+hpo_seeds:
+- 0
+- 1
+- 2
