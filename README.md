@@ -9,12 +9,15 @@ MOSAIC-CLIP learns specialized CLIP experts from a stream in which classes can r
 
 ## Main results
 
-The paper reports mean ± sample standard deviation over five formal Si-Blurry streams.
+Continual-learning results are mean ± sample standard deviation over five formal Si-Blurry seeds. Parentheses show the gain in percentage points (pp) over the runner-up in Table 1 for each metric.
 
-| Dataset | Final accuracy (%) | Stream-progress accuracy AUC (%) |
-| --- | ---: | ---: |
-| CIFAR-100 | 79.79 ± 0.42 | 85.59 ± 0.34 |
-| ImageNet-R | 80.04 ± 0.43 | 84.44 ± 0.48 |
+| Evaluation dataset | Final accuracy (%) | Stream-progress accuracy AUC (%) | Zero-shot accuracy (%) |
+| --- | ---: | ---: | ---: |
+| CIFAR-100 | 79.79 ± 0.42 (+2.25 pp) | 85.59 ± 0.34 (+4.24 pp) | — |
+| ImageNet-R | 80.04 ± 0.43 (+3.03 pp) | 84.44 ± 0.48 (+1.33 pp) | 74.17 |
+| ImageNet-Sketch | — | — | 46.86 |
+
+The runner-up is MG-CLIP on CIFAR-100 and CLAP4CLIP on ImageNet-R for both continual-learning metrics. Zero-shot transfer uses an offline ensemble of 20 CIFAR-100-trained experts. Frozen CLIP scores 72.10% on ImageNet-R and 45.30% on ImageNet-Sketch.
 
 ## Setup
 
