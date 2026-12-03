@@ -58,8 +58,11 @@ def main() -> None:
             "n": len(values),
             "Acc_avg_mean": statistics.fmean(row["Acc_avg"] for row in values),
             "Acc_avg_std_ddof0": statistics.pstdev(row["Acc_avg"] for row in values),
+            "Acc_avg_std_ddof1": statistics.stdev(row["Acc_avg"] for row in values),
             "Acc_fin_mean": statistics.fmean(row["Acc_fin"] for row in values),
+            "Acc_fin_std_ddof1": statistics.stdev(row["Acc_fin"] for row in values),
             "Acc_AUC_mean": statistics.fmean(row["Acc_AUC"] for row in values),
+            "Acc_AUC_std_ddof1": statistics.stdev(row["Acc_AUC"] for row in values),
         })
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)

@@ -83,7 +83,9 @@ The materializer refuses off-grid values and seeds outside `0,1,2`, writes resol
 
 ## Aggregation
 
-Use population standard deviation (`ddof=0`). The aggregator refuses incomplete or substituted seed sets:
+The aggregator reports sample standard deviations (`ddof=1`) for paper
+tables and retains `Acc_avg_std_ddof0` for earlier summaries. It refuses
+incomplete or substituted seed sets:
 
 ```bash
 python scripts/run_sensitivity.py aggregate \

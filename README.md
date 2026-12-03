@@ -7,6 +7,15 @@ MOSAIC-CLIP learns specialized CLIP experts from a stream in which classes can r
 
 ![MOSAIC-CLIP architecture from Figure 3](assets/architecture.png)
 
+## Main results
+
+The paper reports mean ± sample standard deviation over five formal Si-Blurry streams.
+
+| Dataset | Final accuracy (%) | Stream-progress accuracy AUC (%) |
+| --- | ---: | ---: |
+| CIFAR-100 | 79.79 ± 0.42 | 85.59 ± 0.34 |
+| ImageNet-R | 80.04 ± 0.43 | 84.44 ± 0.48 |
+
 ## Setup
 
 Run the commands below from the repository root in a Bash shell. Training and evaluation require a CUDA-capable PyTorch installation. The recorded formal runs used Python 3.12.3 and PyTorch 2.13.0 with CUDA 13.0. The exact OpenAI CLIP commit and ViT-B/16 weight hash are listed in the [formal environment record](environment/formal_environment.json).
@@ -110,7 +119,7 @@ The mainline uses seeds `0, 1, 2, 42, 3407`. Development, ablation, and sensitiv
 
 ## Result format and supplemental experiments
 
-In the result JSON files, `Acc_fin` is final-session accuracy, `Acc_avg` is the arithmetic mean across sessions, and `Acc_AUC` is trapezoidal accuracy AUC normalized by the observed stream-progress span. The aggregator reports a mean for each of these metrics and the population standard deviation of `Acc_avg`.
+In the result JSON files, `Acc_fin` is final-session accuracy, `Acc_avg` is the arithmetic mean across sessions, and `Acc_AUC` is trapezoidal accuracy AUC normalized by the observed stream-progress span. The aggregator reports means and sample standard deviations (`*_std_ddof1`) for all three metrics. Use the `Acc_fin` and `Acc_AUC` summaries to reproduce the two columns above.
 
 - [Reproduction details](docs/reproduction.md) describe each training and evaluation stage.
 - [Experiment guide](docs/experiments.md) covers the registered ablations and sensitivity grids in [the experiment registry](configs/experiments.yaml).
@@ -118,7 +127,7 @@ In the result JSON files, `Acc_fin` is final-session accuracy, `Acc_avg` is the 
 
 ## Source validation and license
 
-Run the static validator from a clean source export before creating run outputs. The validator needs PyYAML and runs without a GPU or datasets. It checks Python syntax, protocol and seed identities, and the hashed file inventory in `RELEASE_MANIFEST.json`.
+Run the static validator from a clean checkout or source export before creating run outputs. The validator needs PyYAML and runs without a GPU or datasets. It checks Python syntax, protocol and seed identities, and the hashed file inventory in `RELEASE_MANIFEST.json`.
 
 ```bash
 python -B scripts/validate_release.py

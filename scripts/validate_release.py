@@ -49,10 +49,22 @@ def sha256_json(value: Any) -> str:
     ).hexdigest()
 
 
-def inventory() -> dict[str, dict[str, Any]]:
+def source_files() -> list[Path]:
+    files = []
+    for path in ROOT.iterdir():
+        if path.name == ".git":
+            continue
+        if path.is_dir():
+            files.extend(child for child in path.rglob("*") if child.is_file())
+        elif path.is_file():
+            files.append(path)
+    return sorted(files)
+
+
+def inventory(files: list[Path]) -> dict[str, dict[str, Any]]:
     result: dict[str, dict[str, Any]] = {}
-    for path in sorted(ROOT.rglob("*")):
-        if not path.is_file() or path.name == "RELEASE_MANIFEST.json":
+    for path in files:
+        if path.name == "RELEASE_MANIFEST.json":
             continue
         relative = path.relative_to(ROOT).as_posix()
         result[relative] = {"bytes": path.stat().st_size, "sha256": sha256_file(path)}
@@ -70,7 +82,7 @@ def main() -> None:
     failures: list[str] = []
     warnings: list[str] = []
 
-    files = [path for path in ROOT.rglob("*") if path.is_file()]
+    files = source_files()
     for path in files:
         relative = path.relative_to(ROOT)
         lower_parts = {part.lower() for part in relative.parts}
@@ -96,7 +108,7 @@ def main() -> None:
                     if marker in text:
                         failures.append(f"stale source-tree marker {marker!r}: {relative}")
 
-    python_files = sorted(ROOT.rglob("*.py"))
+    python_files = [path for path in files if path.suffix == ".py"]
     for path in python_files:
         try:
             tree = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
@@ -254,7 +266,7 @@ def main() -> None:
         warnings.append("project-level LICENSE is not selected; public distribution remains blocked")
 
     manifest_path = ROOT / "RELEASE_MANIFEST.json"
-    current_inventory = inventory()
+    current_inventory = inventory(files)
     if args.write_manifest and not failures:
         manifest = {
             "format": "mosaic_clip_release_source_manifest_v1",

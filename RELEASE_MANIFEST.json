@@ -15,8 +15,8 @@
       "sha256": "0ef00c6994183284501057a7054de118449343b880d37b296b3fbc01fbf6bd36"
     },
     "README.md": {
-      "bytes": 7592,
-      "sha256": "676d6c0592444aec9787f428c58bfe09d5650b8e23eb20b2ac6c3f309edac1c4"
+      "bytes": 7963,
+      "sha256": "35262718a8fdc7003f47ec3ddf91c8161574ec736641545ca2bff53d1f0211c1"
     },
     "artifacts/lineage/invalidation_registry.json": {
       "bytes": 219,
@@ -119,12 +119,12 @@
       "sha256": "fabc686dcec214c41bf9aa55e88bbc81abf4519c597f6886d027d82333754cae"
     },
     "docs/experiments.md": {
-      "bytes": 3370,
-      "sha256": "5bae0cdde2f2fe5318b0fd7b5c126e609a802c52d6b481b94f9c7f915e629e98"
+      "bytes": 3445,
+      "sha256": "f159aa7b2e32bd7fe35297bf6364fe8f78fe2988fa848c6c2030a96290a626e1"
     },
     "docs/reproduction.md": {
-      "bytes": 4444,
-      "sha256": "a426e86ea2de118340a33cbaedc8c156e2ddddb187dc75df9a793ba4aaeea6b4"
+      "bytes": 4813,
+      "sha256": "f022b36214c159ddb03a475c788b7c3cf10313855bc83309dbc353f0858c5376"
     },
     "environment/formal_environment.json": {
       "bytes": 1124,
@@ -219,8 +219,8 @@
       "sha256": "2a5b3edbe7a5f46ede4be18a123a215cca2f1e34ef6efd9343eff51bfdceb0b7"
     },
     "experiments/aggregate.py": {
-      "bytes": 2937,
-      "sha256": "af7e4b6b91d157c7dfcfa8cfee6877face68d1c053b06058b5c3f96de20ea460"
+      "bytes": 3192,
+      "sha256": "f4db641dd2d3204e76668dad88b70fff0de4796b6251b5882ad539c08bde9016"
     },
     "experiments/dispatch.py": {
       "bytes": 973,
@@ -299,8 +299,8 @@
       "sha256": "345aaf93cceeb6fd3eb7c75a19ba1b7b60f45cd85d2fce6b6e60a7e5e30915d5"
     },
     "scripts/validate_release.py": {
-      "bytes": 14265,
-      "sha256": "efe0ece72a59ddb24dbcd7f672b6acac3378c77ccb0f341bc971d399b22daa1a"
+      "bytes": 14558,
+      "sha256": "dff1f7a858727ecd571a68a470d6ae05d073a16dd9a0e52d5fa24f850e28481f"
     },
     "src/mosaic_clip/__init__.py": {
       "bytes": 403,
@@ -532,8 +532,8 @@
     3407
   ],
   "format": "mosaic_clip_release_source_manifest_v1",
-  "generated_at": "2026-12-02T17:16:51.724158+00:00",
+  "generated_at": "2026-12-03T09:14:24.214812+00:00",
   "license_selected": false,
   "status": "SOURCE_BUNDLE_VALIDATED_LICENSE_PENDING",
-  "total_bytes": 9080314
+  "total_bytes": 9081677
 }

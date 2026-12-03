@@ -61,6 +61,9 @@ This reads Official TEST once through frozen CLIP and stores no raw images.
 
 ## 4. Build session-matched expert logits and evaluate one seed
 
+Repeat this step for each formal seed. Set `SEED`, `FEATURE_ROOT`, and
+`RUN` to the values used for that seed in steps 1–2.
+
 ```bash
 python scripts/evaluate.py build-test-cache \
   --run "$RUN/carrier/expert_bank" \
@@ -82,20 +85,23 @@ python scripts/evaluate.py formal \
   --test-primitive runs/test_primitives/cifar100.pt \
   --test-cache "$RUN/official_test_cache" \
   --test-rows 10000 \
-  --output "$RUN/formal" \
+  --output "runs/formal/cifar100/seed_$SEED" \
   --device cuda:0
 ```
 
-Aggregate only after all exact five seeds complete:
+After all five formal seeds complete, aggregate the Official TEST result directory:
 
 ```bash
 python scripts/run_ablation.py aggregate \
-  --input runs/mainline/cifar100 \
-  --output runs/mainline/cifar100/summary.json \
+  --input runs/formal/cifar100 \
+  --output runs/formal/cifar100/summary.json \
   --role mainline
 ```
 
 The same aggregator is exposed by both `run_ablation.py` and `run_sensitivity.py`.
+For the paper's main table, use `Acc_fin_mean` with `Acc_fin_std_ddof1` and
+`Acc_AUC_mean` with `Acc_AUC_std_ddof1`. Round the full-precision summary
+values directly to the displayed precision.
 
 ## 5. ImageNet-R substitutions
 
