@@ -15,8 +15,8 @@
       "sha256": "0ef00c6994183284501057a7054de118449343b880d37b296b3fbc01fbf6bd36"
     },
     "README.md": {
-      "bytes": 8466,
-      "sha256": "3fc3fa4323cdef36a70e4c4187c8e4734285a9d07b9b9ece5863cc495f70ab92"
+      "bytes": 8627,
+      "sha256": "f14d692222a01b5ed164067866f3a2bf5b7448331799c7c9557854ff72b4c559"
     },
     "artifacts/lineage/invalidation_registry.json": {
       "bytes": 219,
@@ -532,8 +532,8 @@
     3407
   ],
   "format": "mosaic_clip_release_source_manifest_v1",
-  "generated_at": "2026-12-03T10:04:59.208284+00:00",
+  "generated_at": "2026-12-03T10:08:12.887816+00:00",
   "license_selected": false,
   "status": "SOURCE_BUNDLE_VALIDATED_LICENSE_PENDING",
-  "total_bytes": 9082180
+  "total_bytes": 9082341
 }
